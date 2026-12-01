@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.1.1 - 2026-12-01
+- CI: Python 3.9 is gone from GitHub's Ubuntu 26.04 runners (end of life). Now tests 3.10 and 3.13,
+  installs ffmpeg with apt / choco; the project requires Python 3.10+.
+- Links point to the real repo, `Zmy-Shaurya/Capcut-compound-clip-unscrambler`.
+
 ## 2.1.0 - 2026-12-01
 - `--diagnose`: writes a privacy-safe `<name>_report.json` (structure only) to share in issues.
 - Docs for people and AI agents: `docs/AI-HANDOFF-GUIDE.md`, `AGENTS.md`, `CLAUDE.md`, `CONTRIBUTING.md`.

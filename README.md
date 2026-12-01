@@ -1,7 +1,7 @@
 # video-unscrambler
 
-[![tests](https://github.com/Zmy-Shaurya/video-unscrambler/actions/workflows/tests.yml/badge.svg)](https://github.com/Zmy-Shaurya/video-unscrambler/actions/workflows/tests.yml)
-![python](https://img.shields.io/badge/python-3.8%2B-blue)
+[![tests](https://github.com/Zmy-Shaurya/Capcut-compound-clip-unscrambler/actions/workflows/tests.yml/badge.svg)](https://github.com/Zmy-Shaurya/Capcut-compound-clip-unscrambler/actions/workflows/tests.yml)
+![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
 Restore MP4 videos that **won't open** because an app scrambled them. Seen so far: vault / "hide
@@ -38,7 +38,7 @@ Or without installing: `python -m video_unscrambler ...` from the `src/` folder.
 
 ## Requirements
 
-- **Python 3.8+.** The core tool has no dependencies.
+- **Python 3.10+.** The core tool has no dependencies.
 - *Optional:* **ffmpeg** on `PATH`. Each output is then checked to decode with 0 errors
   and remuxed with `+faststart` so it starts instantly on phones and the web.
 - **Recommended:** **PyAV** (`pip install ".[refine]"`, or `pip install av numpy`). The key and block

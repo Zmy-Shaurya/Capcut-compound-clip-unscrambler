@@ -174,7 +174,7 @@ The general lesson: the decoder is a good comparator but an imperfect judge. Com
 
 ## 9. The existing tool: video-unscrambler v2.0
 
-Everything in sections 5 to 7 is implemented in a Python package kept at `D:\video-unscrambler` (planned GitHub repo: `Zmy-Shaurya/video-unscrambler`). Try it before writing anything new.
+Everything in sections 5 to 7 is implemented in a Python package kept at `D:\video-unscrambler` (GitHub: [`Zmy-Shaurya/Capcut-compound-clip-unscrambler`](https://github.com/Zmy-Shaurya/Capcut-compound-clip-unscrambler)). Try it before writing anything new.
 
 **Run it**
 
