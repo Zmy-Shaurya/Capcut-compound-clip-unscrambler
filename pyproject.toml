@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-unscrambler"
+dynamic = ["version"]
+description = "Restore MP4 videos scrambled by vault / 'hide files' apps (XOR blocks + crpt trailer)."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Zmy-Shaurya" }]
+keywords = ["mp4", "video", "recovery", "xor", "unscramble", "vault"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Multimedia :: Video",
+    "Environment :: Console",
+]
+dependencies = []
+
+[project.optional-dependencies]
+refine = ["av>=12", "numpy"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+video-unscrambler = "video_unscrambler.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Zmy-Shaurya/video-unscrambler"
+Issues = "https://github.com/Zmy-Shaurya/video-unscrambler/issues"
+
+[tool.setuptools.dynamic]
+version = { attr = "video_unscrambler.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

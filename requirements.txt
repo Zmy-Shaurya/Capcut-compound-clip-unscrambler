@@ -1,0 +1,5 @@
+# Core tool: no dependencies (Python 3.8+ standard library).
+# Exact pattern detection (strongly recommended):
+av>=12
+numpy
+# Optional system tool (not pip): ffmpeg on PATH, for verification and phone-friendly output.

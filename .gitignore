@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Never commit personal media
+*.mp4
+*.mov
+*.m4v
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
